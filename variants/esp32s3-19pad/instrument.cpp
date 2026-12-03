@@ -155,13 +155,13 @@ static const uint8_t SET_TRIADS[NUM_SENSORS] = {
       C5, F3, A3, D5,
         E5, G5, B5,
 };
-// Microtonal: true harmonics (float Hz) of C2 ≈ 65.41; centre = the fundamental.
+// Microtonal: true harmonics (float Hz) of  49.0; centre = the fundamental.
 static const float SET_OVERTONES_HZ[NUM_SENSORS] = {
-        65.41f*2,  65.41f*3,  65.41f*4,
-      65.41f*5,  65.41f*6,  65.41f*7,  65.41f*8,
-    65.41f*9,  65.41f*10, 65.41f*1,  65.41f*11, 65.41f*12,
-      65.41f*13, 65.41f*14, 65.41f*15, 65.41f*16,
-        65.41f*17, 65.41f*18, 65.41f*19,
+        49.0f*2,  49.0f*3,  49.0f*4,
+      49.0f*5,  49.0f*6,  49.0f*7,  49.0f*8,
+    49.0f*9,  49.0f*10, 49.0f*1,  49.0f*11, 49.0f*12,
+      49.0f*13, 49.0f*14, 49.0f*15, 49.0f*16,
+        49.0f*17, 49.0f*18, 49.0f*19,
 };
 }  // namespace nt
 

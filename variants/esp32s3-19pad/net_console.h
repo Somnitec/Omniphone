@@ -189,7 +189,7 @@ private:
         Serial.printf("  RSSI %d dBm  heap %u\n", WiFi.RSSI(), (unsigned)ESP.getFreeHeap());
         if (!_otaInit) {            // one-time OTA + telnet setup
             ArduinoOTA.setHostname(OTA_HOSTNAME);
-            if (strlen(OTA_PASSWORD) > 0) ArduinoOTA.setPassword(OTA_PASSWORD);
+            if (strlen(OTA_PASSWORD) > 0) ArduinoOTA.begin();
             ArduinoOTA
                 .onStart([]()  { Serial.println(F("# OTA: update starting")); if (g_otaBefore) g_otaBefore(); })
                 .onEnd([]()    { Serial.println(F("\n# OTA: done")); if (g_otaAfter) g_otaAfter(); })
