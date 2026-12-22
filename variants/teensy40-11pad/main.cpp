@@ -780,6 +780,7 @@ void loop()
     }
 
     // ── Batch LED update ─────────────────────────────────────────────────────
+    // See MPR121-PWM.md for NXP's PWM5 bug and the independent dimming test.
     // ELE9 (GPIO bit 5) has nothing wired to it, but the chip only lights the
     // ELE10 LED (bit 6) when ELE9 is driven the same — mirror it per board.
     for (uint8_t b = 0; b < NUM_BOARDS; b++)

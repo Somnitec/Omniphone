@@ -229,6 +229,8 @@ pio device monitor -e teensy32-13pad
 ## ⏸ Backlog (Waiting on Decisions)
 
 ### Black 11-Pad (Teensy 4.0) — Board Replacement Decision
+See the [MPR121 ELE9/ELE10 PWM bug and 12-pad bench test plan](variants/teensy40-11pad/MPR121-PWM.md) when revisiting the legacy hardware.
+
 **Board:** Teensy 4.0 | **Pads:** 11 (MPR121)  
 **Status:** Awaiting architecture decision
 
